@@ -1,5 +1,7 @@
 # UK Self Assessment 2025–26 (Excel model)
 
+**Status:** active
+
 This workbook is a simple, **conceptual** estimator for an individual's UK **Self Assessment position for the 2025/26 tax year**.  
 It helps you pull together a few common income types (employment, savings interest, dividends) plus **capital gains** and **pension (SIPP) contributions**, and then shows an estimated **tax due / refund** position after PAYE.
 
